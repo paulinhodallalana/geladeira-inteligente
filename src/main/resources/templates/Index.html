@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Geladeira Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🥶 Geladeira Inteligente</h1>
+
+<div class="form">
+    <h2>Adicionar Alimento</h2>
+
+    <input type="text" id="nome" placeholder="Nome do alimento">
+
+    <select id="categoria">
+        <option value="">Selecione a categoria</option>
+        <option value="FRUTAS">FRUTAS</option>
+        <option value="VERDURAS">VERDURAS</option>
+        <option value="LEGUMES">LEGUMES</option>
+        <option value="CARNES">CARNES</option>
+        <option value="PEIXES">PEIXES</option>
+        <option value="FRUTOS_DO_MAR">FRUTOS_DO_MAR</option>
+        <option value="LATICINIOS">LATICINIOS</option>
+        <option value="OVOS">OVOS</option>
+        <option value="GRAOS">GRAOS</option>
+        <option value="CEREAIS">CEREAIS</option>
+        <option value="MASSAS">MASSAS</option>
+        <option value="PAES">PAES</option>
+        <option value="DOCES">DOCES</option>
+        <option value="BEBIDAS">BEBIDAS</option>
+        <option value="CONGELADOS">CONGELADOS</option>
+        <option value="ENLATADOS">ENLATADOS</option>
+        <option value="TEMPEROS">TEMPEROS</option>
+        <option value="MOLHOS">MOLHOS</option>
+        <option value="OLEOS_E_GORDURAS">OLEOS_E_GORDURAS</option>
+        <option value="SNACKS">SNACKS</option>
+        <option value="FAST_FOOD">FAST_FOOD</option>
+        <option value="VEGETARIANO">VEGETARIANO</option>
+        <option value="VEGANO">VEGANO</option>
+        <option value="OUTROS">OUTROS</option>
+    </select>
+
+    <input type="number" id="quantidade" placeholder="Quantidade">
+    <input type="date" id="validade">
+
+    <button onclick="adicionar()">Adicionar</button>
+</div>
+
+<div>
+    <h2>📦 Alimentos</h2>
+    <ul id="lista"></ul>
+</div>
+
+<div>
+    <h2>🍳 Gerar Receita</h2>
+    <button onclick="gerarReceita()">Gerar Receita</button>
+    <pre id="receita"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
